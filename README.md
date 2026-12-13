@@ -79,7 +79,7 @@ This tool demonstrates practical knowledge of:
 
 ## 📸 Screenshots
 
-*Coming soon*
+See the portfolio site for project context: [yveszamor21.github.io](https://yveszamor21.github.io)
 
 ## 🤝 Contributing
 
@@ -97,7 +97,7 @@ This project is open source and available under the MIT License.
 
 **Yves Zamor**
 - GitHub: [@yveszamor21](https://github.com/yveszamor21)
-- Portfolio: [Coming soon]
+- Portfolio: [yveszamor21.github.io](https://yveszamor21.github.io)
 
 ## 🙏 Acknowledgments
 
